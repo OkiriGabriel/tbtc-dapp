@@ -2,7 +2,7 @@
     "name": "tbtc-dapp",
     "version": "0.17.6-pre",
     "dependencies": {
-        "@0x/subproviders": "^6.0.8",
+        "@0x/subproviders": "^8.0.1",
         "@keep-network/tbtc.js": ">0.19.4-pre <0.19.4-rc",
         "@ledgerhq/hw-app-eth": "^5.38.0",
         "@ledgerhq/hw-transport-u2f": "^5.11.0",
@@ -23,7 +23,7 @@
         "react-lottie": "^1.2.3",
         "react-redux": "^7.1.0",
         "react-router-dom": "^5.1.2",
-        "react-scripts": "3.4.3",
+        "react-scripts": "5.0.1",
         "redux": "^4.0.4",
         "redux-devtools-extension": "^2.13.8",
         "redux-saga": "^1.0.5",
